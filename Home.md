@@ -17,7 +17,7 @@ Collecting a Chest unlocks the recipe in vanilla recipe book.
 
 ## Interface
 
-![Interface](https://raw.githubusercontent.com/cech12/SolarCooker/1.16/material/interface.png)
+![Interface](https://raw.githubusercontent.com/cech12/WoodenHopper/1.16/material/interface.png)
 
 The interface of the Wooden Hopper looks like the interface of a vanilla hopper. But instead of having five slots it has only one.
 
