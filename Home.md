@@ -1,0 +1,34 @@
+This is a **Minecraft Forge** mod which adds a **Wooden Hopper** to the game.
+
+![Wooden Hopper](https://raw.githubusercontent.com/cech12/WoodenHopper/1.16/material/logo.png)
+
+## Features
+* The Wooden Hopper acts like a vanilla hopper but: 
+  * It is only half as fast as a vanilla hopper (16 ticks instead of 8) (configurable).
+  * It has only one slot.
+
+## Crafting
+
+![Crafting recipe](https://raw.githubusercontent.com/cech12/WoodenHopper/1.16/material/crafting.png)
+
+To craft the Wooden Hopper you need five Planks ("minecraft:planks") and one Chest ("forge:chests/wooden").
+
+Collecting a Chest unlocks the recipe in vanilla recipe book.
+
+## Interface
+
+![Interface](https://raw.githubusercontent.com/cech12/SolarCooker/1.16/material/interface.png)
+
+The interface of the Wooden Hopper looks like the interface of a vanilla hopper. But instead of having five slots it has only one.
+
+## Config
+
+### woodenHopperCooldown
+You can set the cooldown of the Wooden Hopper with the config option `woodenHopperCooldown`.
+This value influences the time between two operations of a Wooden Hopper.
+
+Examples:
+* 8 - same time as a vanilla hopper
+* 16 - twice the time of a vanilla hopper (**default value**) 
+
+
