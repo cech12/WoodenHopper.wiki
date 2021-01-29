@@ -1,6 +1,6 @@
 This is a **Minecraft Forge** mod which adds a **Wooden Hopper** to the game.
 
-![Wooden Hopper](https://raw.githubusercontent.com/cech12/WoodenHopper/1.16/material/logo.png)
+![Wooden Hopper](https://raw.githubusercontent.com/cech12/WoodenHopper/1.16/material/hopper.png)
 
 ## Features
 * The Wooden Hopper acts like a vanilla hopper but: 
