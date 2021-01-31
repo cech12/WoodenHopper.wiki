@@ -25,7 +25,7 @@ The interface of the Wooden Hopper looks like the interface of a vanilla hopper.
 
 ### woodenHopperCooldown
 You can set the cooldown of the Wooden Hopper with the config option `woodenHopperCooldown`.
-This value influences the time between two operations of a Wooden Hopper.
+This value sets the time (in ticks) between two operations of a Wooden Hopper.
 
 Examples:
 * 8 - same time as a vanilla hopper
