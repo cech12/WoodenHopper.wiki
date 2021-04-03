@@ -31,14 +31,14 @@ Examples:
 * 8 - same time as a vanilla hopper
 * 16 - twice the time of a vanilla hopper (**default value**) 
 
-### woodenHopperPullItemsFromWorldEnabled 
+### woodenHopperPullItemsFromWorldEnabled (since version 1.1.0)
 You can enable/disable pulling item entities lying above the Wooden Hopper with the config option `woodenHopperPullItemsFromWorldEnabled`.
 
 Values:
 * true - enabled (**default value**)
 * false - disabled
 
-### woodenHopperPullItemsFromInventoriesEnabled
+### woodenHopperPullItemsFromInventoriesEnabled (since version 1.1.0)
 You can enable/disable pulling items from inventories above the Wooden Hopper with the config option `woodenHopperPullItemsFromInventoriesEnabled`.
 This also includes the inventories of other Wooden Hoppers. This config options has no effect on the pushing mechanism.
 
